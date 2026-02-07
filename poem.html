@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mi Amor ❤️</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            text-align: center;
+            font-family: cursive;
+            background-color: #fff0f3;
+            padding: 30px 15px;
+            overflow: hidden;
+        }
+
+        h2 {
+            font-size: 24px;
+        }
+
+        p {
+            font-size: 17px;
+            line-height: 1.5;
+            margin-bottom: 15px;
+        }
+
+        button {
+            width: 80%;
+            max-width: 300px;
+            padding: 15px;
+            font-size: 20px;
+            border-radius: 25px;
+            border: none;
+            background-color: #ff4d6d;
+            color: white;
+            margin: 10px auto;
+            cursor: pointer;
+        }
+
+        .heart {
+            position: fixed;
+            top: -10px;
+            font-size: 22px;
+            animation: fall linear forwards;
+        }
+
+        @keyframes fall {
+            to {
+                transform: translateY(110vh);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<h2>🌹 amor de mi vida🌹</h2>
+
+<p>
+    i will love you for as long as the earth<br>
+    dances around the sun,<br>
+    for every night that meets its dawn,<br>
+    you'll be my only one.<br>
+
+    and when the skies forget to glow,<br>
+    and the time begins to fade,<br>
+    my love will linger in the stars,<br>
+    a promise softly made.<br>
+
+    and when the stars forget their light,<br>
+    i promise to love you still,<br>
+    until the end on endless night,<br>
+    and time itself stands ill.<br>
+
+    -E.A Patinios<br>
+</p>
+
+<div class="question">Will you be my Valentine? 💖</div>
+.question {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+<a href="/yes"><button>Yes 💕</button></a>
+<a href="/yes"><button>Yes ❤️</button></a>
+
+<script>
+    function createHeart() {
+        const heart = document.createElement("div");
+        heart.classList.add("heart");
+        heart.innerHTML = "❤️";
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.animationDuration = (4 + Math.random() * 3) + "s";
+
+        document.body.appendChild(heart);
+
+        setTimeout(() => {
+            heart.remove();
+        }, 7000);
+    }
+
+    setInterval(createHeart, 350);
+</script>
+
+</body>
+</html>

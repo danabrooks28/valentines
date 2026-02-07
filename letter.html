@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For Mi Amor preciosa 💌</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: #ffe6ea;
+            font-family: cursive;
+        }
+
+        .envelope {
+            width: 280px;
+            height: 180px;
+            background: #ff4d6d;
+            position: relative;
+            cursor: pointer;
+            border-radius: 8px;
+        }
+
+        .flap {
+            position: absolute;
+            top: 0;
+            width: 0;
+            height: 0;
+            border-left: 140px solid transparent;
+            border-right: 140px solid transparent;
+            border-bottom: 90px solid #ff1f4d;
+            transform-origin: top;
+            transition: transform 1s ease;
+        }
+
+        .envelope.open .flap {
+            transform: rotateX(180deg);
+        }
+
+        .label {
+            position: absolute;
+            bottom: 20px;
+            width: 100%;
+            text-align: center;
+            color: white;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="envelope" onclick="openEnvelope()">
+    <div class="flap"></div>
+    <div class="label">For Mi Amor 💖</div>
+</div>
+
+<script>
+    function openEnvelope() {
+        document.querySelector('.envelope').classList.add('open');
+        setTimeout(() => {
+            window.location.href = "/poem";
+        }, 1600);
+    }
+</script>
+
+</body>
+</html>
